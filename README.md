@@ -2,6 +2,7 @@
 
 [![CLI Tests](https://github.com/magenta/magenta-realtime/actions/workflows/cli_tests.yml/badge.svg)](https://github.com/magenta/magenta-realtime/actions/workflows/cli_tests.yml)
 
+
 > [!NOTE]
 > **Go [here](https://magenta.withgoogle.com/mrt2) for pre-built Apps & Plugins.**
 
